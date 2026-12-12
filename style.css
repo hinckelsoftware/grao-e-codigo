@@ -1,0 +1,805 @@
+/* =========================================================
+   Grão & Código — versão final do módulo de CSS
+   ========================================================= */
+
+/* ===== FONTES (Etapa 2) ===== */
+@font-face {
+  font-family: "Playfair Display";
+  src: url("fontes/playfair-bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* ===== VARIÁVEIS ===== */
+:root {
+  --cor-primaria: hsl(25 34% 33%);
+  --cor-primaria-escura: hsl(25 35% 24%);
+  --cor-primaria-clara: hsl(25 34% 33% / 0.12);
+  --cor-texto: hsl(28 28% 13%);
+  --cor-texto-suave: hsl(29 14% 37%);
+  --cor-fundo: hsl(33 53% 97%);
+  --cor-fundo-alt: hsl(32 52% 90%);
+  --cor-superficie: hsl(0 0% 100%);
+  --cor-borda: hsl(31 35% 87%);
+  --cor-topo: hsl(0 0% 100% / 0.8);
+}
+
+/* ===== BASE ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--cor-texto);
+  background-color: var(--cor-fundo);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: 1.75rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+h3 {
+  font-size: 1.125rem;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+section {
+  padding: 4rem 0;
+}
+
+/* Botões */
+.botao {
+  display: inline-block;
+  padding: 0.6em 1.4em;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  color: white;
+  background-color: var(--cor-primaria);
+  border: 2px solid var(--cor-primaria);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background-color: var(--cor-primaria-escura);
+  border-color: var(--cor-primaria-escura);
+}
+
+.botao-secundario {
+  color: var(--cor-primaria);
+  background-color: transparent;
+}
+
+.botao-secundario:hover {
+  color: white;
+}
+
+.botao-pequeno {
+  font-size: 0.875rem;
+}
+
+/* Topo */
+.topo {
+  padding: 1rem 0;
+  background-color: var(--cor-superficie);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--cor-primaria);
+}
+
+.menu a {
+  font-weight: 500;
+}
+
+.menu a:hover {
+  color: var(--cor-primaria);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--cor-fundo-alt), var(--cor-fundo));
+}
+
+.hero p {
+  font-size: 1.125rem;
+  color: var(--cor-texto-suave);
+}
+
+.hero-imagem {
+  position: relative;
+  height: 320px;
+  font-size: 8rem;
+  border-radius: 24px;
+  background: linear-gradient(135deg, var(--cor-primaria), #c08552);
+}
+
+.carimbo {
+  position: absolute;
+  right: 1.25rem;
+  bottom: 1rem;
+  padding: 0.25em 0.75em;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: white;
+  border: 2px solid white;
+  border-radius: 8px;
+}
+
+/* Vantagens */
+.vantagem {
+  padding: 1.5rem;
+  background-color: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: 16px;
+}
+
+.vantagem-icone {
+  display: inline-block;
+  font-size: 2rem;
+}
+
+.vantagem p {
+  color: var(--cor-texto-suave);
+}
+
+/* História */
+.historia {
+  background-color: var(--cor-superficie);
+}
+
+.historia-conteudo {
+  max-width: 720px;
+}
+
+.historia-foto {
+  width: 160px;
+  height: 160px;
+  margin: 1.5rem auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 4.5rem;
+  background-color: var(--cor-fundo-alt);
+  border-radius: 50%;
+}
+
+blockquote {
+  padding: 1rem 1.5rem;
+  font-style: italic;
+  background-color: var(--cor-fundo-alt);
+  border-left: 4px solid var(--cor-primaria);
+  border-radius: 0 12px 12px 0;
+}
+
+cite {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  font-style: normal;
+  color: var(--cor-texto-suave);
+}
+
+/* Cardápio */
+.cardapio {
+  background-color: var(--cor-fundo-alt);
+}
+
+.card {
+  background-color: var(--cor-superficie);
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card-foto {
+  padding: 1.5rem;
+  font-size: 4rem;
+  text-align: center;
+  background-color: var(--cor-fundo-alt);
+}
+
+.card-corpo {
+  padding: 1.25rem;
+}
+
+.card p {
+  color: var(--cor-texto-suave);
+}
+
+.preco {
+  font-size: 1.25rem;
+  color: var(--cor-primaria);
+}
+
+.selo {
+  padding: 0.25em 0.75em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: white;
+  background-color: #c0392b;
+  border-radius: 999px;
+}
+
+.selo-esgotado {
+  background-color: #555555;
+}
+
+/* Tabela de preços */
+.tabela-rolagem {
+  max-width: 720px;
+  margin: 0 auto;
+  border: 1px solid var(--cor-borda);
+  border-radius: 16px;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--cor-superficie);
+}
+
+.tabela th,
+.tabela td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.tabela thead {
+  color: white;
+  background-color: var(--cor-primaria);
+}
+
+/* Reserva */
+.reserva {
+  background-color: var(--cor-fundo-alt);
+}
+
+.reserva-form {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: var(--cor-superficie);
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.campo label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.campo input,
+.campo textarea {
+  padding: 0.75rem;
+  font: inherit;
+  color: inherit;
+  background-color: var(--cor-fundo);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+}
+
+/* Rodapé */
+.rodape {
+  padding: 3rem 0 1.5rem;
+  color: #d9cbbd;
+  background-color: #1f1711;
+}
+
+.rodape h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  color: white;
+}
+
+.rodape .logo {
+  color: white;
+}
+
+.rodape-copy {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  font-size: 0.875rem;
+  text-align: center;
+  border-top: 1px solid #4a3b2e;
+}
+
+/* ===== LAYOUT (aula passada) ===== */
+.topo {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.topo-conteudo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.menu {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.topo-botao {
+  display: none;
+}
+
+.hero-conteudo {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.hero-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.hero-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.hero-imagem {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.vantagens-lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.vantagem {
+  flex: 1 1 220px;
+}
+
+.cardapio-grade {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.card-corpo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.card-rodape {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.selo {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+}
+
+.reserva-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.campo-check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.rodape-conteudo {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+/* ===== ACABAMENTO (escrito na aula de hoje) ===== */
+
+/* --- Etapa 1: seletores avançados --- */
+h2 + p {
+  margin-bottom: 2rem;
+  text-align: center;
+  color: var(--cor-texto-suave);
+}
+
+.tabela-rolagem {
+  overflow-x: auto;
+}
+
+.tabela tbody tr:nth-child(even) {
+  background-color: var(--cor-fundo-alt);
+}
+
+.tabela td:first-child {
+  font-weight: 600;
+}
+
+.tabela tbody tr:hover {
+  background-color: var(--cor-primaria-clara);
+}
+
+.historia-texto > * + * {
+  margin-top: 1rem;
+}
+
+.historia-texto > p:first-child::first-letter {
+  float: left;
+  padding-right: 0.5rem;
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--cor-primaria);
+}
+
+a[target="_blank"]::after {
+  content: " ↗";
+}
+
+a[href^="mailto:"]::before {
+  content: "✉ ";
+}
+
+input[required] {
+  border-left: 4px solid var(--cor-primaria);
+}
+
+input[type="checkbox"] {
+  accent-color: var(--cor-primaria);
+}
+
+input:checked + label {
+  font-weight: 600;
+  color: var(--cor-primaria);
+}
+
+::placeholder {
+  font-style: italic;
+  color: var(--cor-texto-suave);
+}
+
+:focus-visible {
+  outline: 3px solid var(--cor-primaria);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: white;
+  background-color: var(--cor-primaria);
+}
+
+/* --- Etapa 2: cores, fontes e unidades --- */
+h1,
+h2,
+.logo {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.hero p {
+  max-width: 60ch;
+}
+
+/* --- Etapa 3: variável com escopo --- */
+.card-destaque {
+  --cor-primaria: hsl(8 65% 50%);
+  --cor-primaria-escura: hsl(8 65% 40%);
+}
+
+/* --- Etapa 4: transições e transformações --- */
+.botao {
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.botao:hover {
+  transform: translateY(-2px);
+}
+
+.card {
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.16);
+}
+
+.vantagem-icone {
+  transition: transform 0.2s;
+}
+
+.vantagem:hover .vantagem-icone {
+  transform: scale(1.25) rotate(-8deg);
+}
+
+.carimbo {
+  transform: rotate(-6deg);
+}
+
+.menu a {
+  position: relative;
+}
+
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--cor-primaria);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s;
+}
+
+.menu a:hover::after {
+  transform: scaleX(1);
+}
+
+.hero-imagem {
+  transition: transform 0.4s;
+}
+
+.hero-imagem:hover {
+  transform: perspective(800px) rotateY(-10deg);
+}
+
+/* --- Etapa 5: animações --- */
+@keyframes flutuar {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes entrar {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulsar {
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.xicara {
+  animation: flutuar 2s ease-in-out infinite alternate;
+}
+
+/* Fumaça da xícara (pedido da turma): dois filhos falsos que sobem e somem */
+.xicara {
+  position: relative;
+}
+
+.xicara::before,
+.xicara::after {
+  content: "";
+  position: absolute;
+  top: 20%;
+  left: 38%;
+  width: 0.12em;
+  height: 0.3em;
+  border-radius: 50%;
+  background-color: hsl(0 0% 100% / 0.8);
+  filter: blur(4px);
+  opacity: 0;
+  animation: fumaca 2.5s ease-out infinite;
+}
+
+.xicara::after {
+  left: 50%;
+  animation-delay: 1.25s;
+}
+
+@keyframes fumaca {
+  0% {
+    opacity: 0;
+    transform: translateY(0) scaleX(1);
+  }
+
+  30% {
+    opacity: 0.8;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-60px) scaleX(2.5);
+  }
+}
+
+.hero-texto > * {
+  animation: entrar 0.6s ease-out both;
+}
+
+.hero-texto > :nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.hero-texto > :nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.card-destaque .selo {
+  animation: pulsar 1.6s ease-in-out infinite;
+}
+
+/* --- Etapa 8: filtros e blend modes --- */
+.card-esgotado {
+  filter: grayscale(1);
+  opacity: 0.7;
+}
+
+.xicara {
+  filter: drop-shadow(0 14px 10px rgba(0, 0, 0, 0.35));
+}
+
+.hero-imagem {
+  background-image:
+    repeating-linear-gradient(45deg, hsl(0 0% 100% / 0.25) 0 2px, transparent 2px 16px),
+    linear-gradient(135deg, var(--cor-primaria), #c08552);
+  background-blend-mode: soft-light;
+}
+
+.carimbo {
+  mix-blend-mode: overlay;
+}
+
+/* --- Etapas 8 e 9: topo translúcido, só onde o navegador suporta --- */
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .topo {
+    background-color: var(--cor-topo);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+  }
+}
+
+
+/* ===== TELAS MAIORES (os @media ficam sempre no fim) ===== */
+@media (min-width: 768px) {
+  .topo-conteudo {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .topo-botao {
+    display: inline-block;
+  }
+
+  .hero-conteudo {
+    flex-direction: row;
+    align-items: center;
+    gap: 3rem;
+  }
+
+  .hero-texto,
+  .hero-imagem {
+    flex: 1;
+  }
+
+  .cardapio-grade {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card-destaque {
+    grid-column: span 2;
+  }
+
+  .reserva-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .campo-largo,
+  .campo-check,
+  .reserva-form .botao {
+    grid-column: span 2;
+  }
+
+  .rodape-conteudo {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+
+  /* Etapa 1: float só quando tem espaço */
+  .historia-foto {
+    float: right;
+    margin: 0 0 1rem 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cardapio-grade {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ===== TEMA ESCURO (Etapa 3) ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --cor-primaria: hsl(25 41% 49%);
+    --cor-primaria-escura: hsl(25 44% 41%);
+    --cor-primaria-clara: hsl(25 41% 49% / 0.18);
+    --cor-texto: hsl(25 52% 90%);
+    --cor-texto-suave: hsl(25 24% 72%);
+    --cor-fundo: hsl(25 26% 8%);
+    --cor-fundo-alt: hsl(25 26% 11%);
+    --cor-superficie: hsl(25 26% 14%);
+    --cor-borda: hsl(25 24% 22%);
+    --cor-topo: hsl(25 26% 14% / 0.8);
+  }
+}
+
+/* ===== MENOS MOVIMENTO (Etapa 5) ===== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

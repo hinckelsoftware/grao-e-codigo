@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grão &amp; Código — cafeteria para devs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a class="logo" href="#">☕ Grão &amp; Código</a>
+
+      <nav aria-label="Principal">
+        <ul class="menu">
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#reserva">Reservas</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <a class="botao topo-botao" href="#cardapio">Pedir agora</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-conteudo">
+        <div class="hero-texto">
+          <h1>Café forte para código limpo</h1>
+          <p>A cafeteria feita para quem programa: internet rápida, tomada em toda mesa e café que não deixa o deploy de sexta dar errado.</p>
+          <div class="hero-acoes">
+            <a class="botao" href="#cardapio">Ver cardápio</a>
+            <a class="botao botao-secundario" href="#reserva">Reservar mesa</a>
+          </div>
+        </div>
+
+        <div class="hero-imagem" role="img" aria-label="Xícara de café">
+          <span class="xicara">☕</span>
+          <span class="carimbo">desde 2019</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="vantagens" id="vantagens">
+      <div class="container">
+        <h2>Por que aqui?</h2>
+        <p>Quatro motivos para trazer o notebook.</p>
+
+        <div class="vantagens-lista">
+          <article class="vantagem">
+            <span class="vantagem-icone" aria-hidden="true">⚡</span>
+            <h3>Wi-Fi de 1 Gb</h3>
+            <p>Sobe o projeto inteiro antes do café esfriar.</p>
+          </article>
+
+          <article class="vantagem">
+            <span class="vantagem-icone" aria-hidden="true">🔌</span>
+            <h3>Tomada em toda mesa</h3>
+            <p>Ninguém disputa o canto da parede.</p>
+          </article>
+
+          <article class="vantagem">
+            <span class="vantagem-icone" aria-hidden="true">🤫</span>
+            <h3>Sala silenciosa</h3>
+            <p>Para reunião, entrevista ou aquele bug difícil.</p>
+          </article>
+
+          <article class="vantagem">
+            <span class="vantagem-icone" aria-hidden="true">🌙</span>
+            <h3>Aberto até meia-noite</h3>
+            <p>Porque a inspiração não bate ponto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="historia" id="historia">
+      <div class="container historia-conteudo">
+        <h2>Nossa história</h2>
+
+        <div class="historia-foto" role="img" aria-label="Muda de café">🌱</div>
+
+        <div class="historia-texto">
+          <p>Tudo começou em 2019, com um carrinho de café na porta de um coworking. A fila era de programadores, e o pedido era sempre o mesmo: um espresso forte e uma tomada livre.</p>
+          <p>Dois anos depois o carrinho virou loja. As mesas ganharam tomadas, a internet ganhou fibra e o cardápio ganhou nomes que só quem programa entende.</p>
+          <blockquote>
+            <p>Aqui ninguém pergunta se você vai demorar. A gente pergunta se o build passou.</p>
+            <cite>Dona Lúcia, fundadora</cite>
+          </blockquote>
+          <p>Hoje somos doze pessoas, três torras diferentes e uma regra que nunca mudou: café bom, internet rápida e silêncio para quem precisa.</p>
+          <p>Se o seu código compilou de primeira, o próximo café é por nossa conta.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cardapio" id="cardapio">
+      <div class="container">
+        <h2>Cardápio</h2>
+        <p>Tudo feito na hora, do grão ao prato.</p>
+
+        <div class="cardapio-grade">
+          <article class="card card-destaque">
+            <span class="selo">Mais pedido</span>
+            <div class="card-foto" aria-hidden="true">☕</div>
+            <div class="card-corpo">
+              <h3>Espresso duplo</h3>
+              <p>Dois shots de um blend da casa, torra média, com notas de chocolate e caramelo. O combustível oficial das madrugadas de entrega.</p>
+              <div class="card-rodape">
+                <strong class="preco">R$ 9,00</strong>
+                <a class="botao botao-pequeno" href="#">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-foto" aria-hidden="true">🥛</div>
+            <div class="card-corpo">
+              <h3>Cappuccino</h3>
+              <p>Espresso, leite vaporizado e canela.</p>
+              <div class="card-rodape">
+                <strong class="preco">R$ 14,00</strong>
+                <a class="botao botao-pequeno" href="#">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-foto" aria-hidden="true">🥐</div>
+            <div class="card-corpo">
+              <h3>Croissant</h3>
+              <p>Massa folhada na manteiga, assada toda manhã. Pode pedir com presunto e queijo ou só com geleia da casa.</p>
+              <div class="card-rodape">
+                <strong class="preco">R$ 12,00</strong>
+                <a class="botao botao-pequeno" href="#">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card-esgotado">
+            <span class="selo selo-esgotado">Esgotado hoje</span>
+            <div class="card-foto" aria-hidden="true">🍰</div>
+            <div class="card-corpo">
+              <h3>Bolo de cenoura</h3>
+              <p>Com cobertura de chocolate de verdade.</p>
+              <div class="card-rodape">
+                <strong class="preco">R$ 11,00</strong>
+                <a class="botao botao-pequeno" href="#">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-foto" aria-hidden="true">🧀</div>
+            <div class="card-corpo">
+              <h3>Pão de queijo</h3>
+              <p>Porção com seis, saindo do forno a cada meia hora.</p>
+              <div class="card-rodape">
+                <strong class="preco">R$ 7,00</strong>
+                <a class="botao botao-pequeno" href="#">Pedir</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="precos" id="precos">
+      <div class="container">
+        <h2>Bebidas por tamanho</h2>
+        <p>Do gole rápido ao copo de maratona.</p>
+
+        <div class="tabela-rolagem">
+          <table class="tabela">
+            <thead>
+              <tr>
+                <th>Bebida</th>
+                <th>Pequeno</th>
+                <th>Médio</th>
+                <th>Grande</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Espresso</td>
+                <td>R$ 6,00</td>
+                <td>R$ 9,00</td>
+                <td>R$ 11,00</td>
+              </tr>
+              <tr>
+                <td>Cappuccino</td>
+                <td>R$ 11,00</td>
+                <td>R$ 14,00</td>
+                <td>R$ 17,00</td>
+              </tr>
+              <tr>
+                <td>Latte</td>
+                <td>R$ 10,00</td>
+                <td>R$ 13,00</td>
+                <td>R$ 16,00</td>
+              </tr>
+              <tr>
+                <td>Mocha</td>
+                <td>R$ 12,00</td>
+                <td>R$ 15,00</td>
+                <td>R$ 18,00</td>
+              </tr>
+              <tr>
+                <td>Chá gelado</td>
+                <td>R$ 8,00</td>
+                <td>R$ 10,00</td>
+                <td>R$ 12,00</td>
+              </tr>
+              <tr>
+                <td>Chocolate quente</td>
+                <td>R$ 11,00</td>
+                <td>R$ 14,00</td>
+                <td>R$ 17,00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="reserva" id="reserva">
+      <div class="container">
+        <h2>Reserve sua mesa</h2>
+        <p>Garanta a mesa perto da tomada.</p>
+
+        <form class="reserva-form" action="#" method="post">
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Como te chamamos?" required>
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+          </div>
+
+          <div class="campo">
+            <label for="data">Data</label>
+            <input type="date" id="data" name="data">
+          </div>
+
+          <div class="campo">
+            <label for="pessoas">Pessoas</label>
+            <input type="number" id="pessoas" name="pessoas" min="1" max="8" placeholder="2">
+          </div>
+
+          <div class="campo campo-largo">
+            <label for="obs">Observações</label>
+            <textarea id="obs" name="obs" rows="3" placeholder="Precisa de mesa silenciosa? Tomada extra?"></textarea>
+          </div>
+
+          <div class="campo-check">
+            <input type="checkbox" id="novidades" name="novidades">
+            <label for="novidades">Quero receber novidades por e-mail</label>
+          </div>
+
+          <button class="botao" type="submit">Reservar</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape" id="contato">
+    <div class="container">
+      <div class="rodape-conteudo">
+        <div>
+          <a class="logo" href="#">☕ Grão &amp; Código</a>
+          <p>Café forte para código limpo.</p>
+        </div>
+
+        <div>
+          <h3>Horários</h3>
+          <p>Segunda a sexta: 7h à 0h</p>
+          <p>Sábado: 8h às 22h</p>
+        </div>
+
+        <div>
+          <h3>Contato</h3>
+          <p>Rua das Flores, 123</p>
+          <p><a href="mailto:contato@graoecodigo.example">contato@graoecodigo.example</a></p>
+          <p><a href="https://example.com/graoecodigo" target="_blank" rel="noopener">Instagram</a></p>
+        </div>
+      </div>
+
+      <p class="rodape-copy">© 2026 Grão &amp; Código — projeto de aula.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
